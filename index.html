@@ -82,6 +82,29 @@ th{background:#efe1ca}
 }
 
 </style>
+<style id="licquiz-tools">
+@font-face{font-family:LicQuizLora;src:url("/Site-M-Weens/assets/licquiz/Lora_700Bold.woff") format("woff");font-weight:700;font-display:swap}
+.lq-tools{display:grid;grid-template-columns:minmax(0,1fr);justify-self:end;align-self:center;gap:8px;position:relative;z-index:1;box-sizing:border-box;width:min(100%,205px);min-width:0}
+.lq-tools>a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:44px;width:100%;margin:0;padding:6px 12px;border-radius:16px;text-decoration:none;box-shadow:0 3px 8px #11112a30;transition:box-shadow .16s,transform .16s}
+.lq-tools>a.lq-doc{background:#fff;color:#252545;border:1px solid #25254525;font:700 14px/1.3 system-ui,sans-serif}
+.lq-tools>a.lq-quiz{isolation:isolate;gap:6px;background:#101328;color:#fbfaff;border:1px solid #ffcd55;font:700 23px/1.1 LicQuizLora,Lora,Georgia,serif;letter-spacing:-.05em;text-transform:none}
+.lq-tools .lq-quiz svg{display:block;width:34px;height:33px;flex-shrink:0;color:#ffcd55}
+.lq-tools .lq-quiz b{color:#ffcd55;font:inherit}
+.lq-tools>a:is(:hover,:focus-visible){box-shadow:0 4px 14px #1315344d;transform:translateY(-2px)}
+.lq-tools>a:focus-visible{outline:3px solid #ffcd55;outline-offset:2px;box-shadow:0 0 0 6px #101328}
+@media(prefers-reduced-motion:reduce){.lq-tools>a:is(:hover,:focus-visible){transition:none;transform:none}}
+@media print{.lq-tools{display:none}}
+
+.session .session-head{grid-template-columns:auto minmax(0,1fr) 205px}
+.session .session-head>div:nth-child(2){overflow-wrap:anywhere}
+.session .session-head label.done{display:flex;width:fit-content;align-items:center;gap:6px;margin-top:12px;cursor:pointer}
+@media(max-width:720px){
+ .session .session-head{grid-template-columns:auto minmax(0,1fr);padding:16px;gap:12px}
+ .session .session-head>.lq-tools{grid-column:1/-1}
+}
+@media print{.session .session-head{grid-template-columns:auto minmax(0,1fr)}}
+
+</style>
 </head>
 <body>
 <div class="top">
@@ -136,16 +159,11 @@ th{background:#efe1ca}
 <span class="tag">Découverte · Traduction</span>
 <h3>La tragédie de Lucrèce</h3>
 <div>Pourquoi la monarchie romaine s’est-elle effondrée ?</div>
-</div>
 <label class="done">
-<input type="checkbox" data-done> Séance faite</label>
+<input type="checkbox" data-done> Séance faite</label></div><div class="lq-tools"><a class="lq-doc" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1x5Td6lrt5RhSS-LzsSSWijysKsdCtcU_/view">📄 Document de classe</a><a class="lq-quiz" href="https://je-taime-maman-quiz-lecture.wweens.chatgpt.site/seances?seq=lat5&amp;s=1" target="_blank" rel="noopener" aria-label="LicQuiz · Séance 1 · La tragédie de Lucrèce (nouvel onglet)" title="Jouer sur LicQuiz · Séance 1 · La tragédie de Lucrèce"><svg viewBox="0 0 52 50" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M25 3A21 21 0 1 0 46 24A21 21 0 0 0 25 3M25 10a14 14 0 1 1 0 28a14 14 0 1 1 0-28" fill-rule="evenodd"/><path d="M25 31L36 31L49 46L38 46Z"/><path d="M16 21C16 9 34 9 34 20C34 26 28 26 27 30H22C22 23 28 24 28 20C28 16 22 16 22 21Z" fill="white"/></svg><span>Lic<b>Quiz</b></span></a></div>
 </header>
 <div class="session-body">
-<div class="links">
-<a class="btn" target="_blank" href="https://drive.google.com/file/d/1x5Td6lrt5RhSS-LzsSSWijysKsdCtcU_/view">📄 Document classe</a>
-<a class="btn" target="_blank" href="https://dixit.nathan.fr/9782091717043/asset/ch1_botticelli_anim/index.html">🖼️ Tableau animé</a>
-<a class="btn" target="_blank" href="https://wayground.com/join?gc=57484517&amp;source=liveDashboard">🎮 Wayground</a>
-</div>
+<div class="links"><a class="btn" target="_blank" href="https://dixit.nathan.fr/9782091717043/asset/ch1_botticelli_anim/index.html">🖼️ Tableau animé</a></div>
 <p class="notice">En 509 av. J.-C., le drame de Lucrèce devient le symbole de la tyrannie des Tarquin et provoque la révolte conduite par Brutus.</p>
 <details open>
 <summary>🖼️ Entrer dans la séance avec Botticelli</summary>
@@ -186,15 +204,11 @@ th{background:#efe1ca}
 <span class="tag">Vocabulaire</span>
 <h3>Les mots de la République</h3>
 <div>Mémoriser et réinvestir le lexique républicain.</div>
-</div>
 <label class="done">
-<input type="checkbox" data-done> Séance faite</label>
+<input type="checkbox" data-done> Séance faite</label></div><div class="lq-tools"><a class="lq-doc" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1M4qieZg7wah-xtR3EG_DhlKS9oS7msjY/view">📄 Document de classe</a><a class="lq-quiz" href="https://je-taime-maman-quiz-lecture.wweens.chatgpt.site/seances?seq=lat5&amp;s=2" target="_blank" rel="noopener" aria-label="LicQuiz · Séance 2 · Les mots de la République (nouvel onglet)" title="Jouer sur LicQuiz · Séance 2 · Les mots de la République"><svg viewBox="0 0 52 50" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M25 3A21 21 0 1 0 46 24A21 21 0 0 0 25 3M25 10a14 14 0 1 1 0 28a14 14 0 1 1 0-28" fill-rule="evenodd"/><path d="M25 31L36 31L49 46L38 46Z"/><path d="M16 21C16 9 34 9 34 20C34 26 28 26 27 30H22C22 23 28 24 28 20C28 16 22 16 22 21Z" fill="white"/></svg><span>Lic<b>Quiz</b></span></a></div>
 </header>
 <div class="session-body">
-<div class="links">
-<a class="btn" target="_blank" href="https://drive.google.com/file/d/1M4qieZg7wah-xtR3EG_DhlKS9oS7msjY/view">📄 Document classe</a>
-<a class="btn" target="_blank" href="https://wayground.com/join?gc=32711909&amp;source=liveDashboard">🎮 Wayground</a>
-</div>
+
 <p class="notice">Clique sur les cartes pour révéler la traduction. Observe aussi les familles de mots français issues du latin.</p>
 <details open>
 <summary>🃏 Le vocabulaire essentiel</summary>
@@ -232,16 +246,11 @@ th{background:#efe1ca}
 <span class="tag">Étude de la langue</span>
 <h3>La 3e déclinaison</h3>
 <div>Reconnaître et décliner les noms en <i>-is</i>.</div>
-</div>
 <label class="done">
-<input type="checkbox" data-done> Séance faite</label>
+<input type="checkbox" data-done> Séance faite</label></div><div class="lq-tools"><a class="lq-doc" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1u1k4mrRsD7ZdTrF6mRtx1Cb2MeQtPKS0/view">📄 Document de classe</a><a class="lq-quiz" href="https://je-taime-maman-quiz-lecture.wweens.chatgpt.site/seances?seq=lat5&amp;s=3" target="_blank" rel="noopener" aria-label="LicQuiz · Séance 3 · La 3e déclinaison (nouvel onglet)" title="Jouer sur LicQuiz · Séance 3 · La 3e déclinaison"><svg viewBox="0 0 52 50" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M25 3A21 21 0 1 0 46 24A21 21 0 0 0 25 3M25 10a14 14 0 1 1 0 28a14 14 0 1 1 0-28" fill-rule="evenodd"/><path d="M25 31L36 31L49 46L38 46Z"/><path d="M16 21C16 9 34 9 34 20C34 26 28 26 27 30H22C22 23 28 24 28 20C28 16 22 16 22 21Z" fill="white"/></svg><span>Lic<b>Quiz</b></span></a></div>
 </header>
 <div class="session-body">
-<div class="links">
-<a class="btn" target="_blank" href="https://drive.google.com/file/d/1u1k4mrRsD7ZdTrF6mRtx1Cb2MeQtPKS0/view">📄 Document classe</a>
-<a class="btn" target="_blank" href="https://drive.google.com/file/d/190K3QCTFjBzfvkE6wv_u1cx90KNaNcM8/view?usp=drivesdk">▶️ Leçon vidéo</a>
-<a class="btn" target="_blank" href="https://wayground.com/join?gc=56282387&amp;source=liveDashboard">🎮 Wayground</a>
-</div>
+<div class="links"><a class="btn" target="_blank" href="https://drive.google.com/file/d/190K3QCTFjBzfvkE6wv_u1cx90KNaNcM8/view?usp=drivesdk">▶️ Leçon vidéo</a></div>
 <p class="notice">
 <b>Repère-clé :</b> les noms de la 3e déclinaison ont un génitif singulier en <b>-is</b>. Pour trouver le radical, on retire cette terminaison.</p>
 <details open>
@@ -328,17 +337,12 @@ th{background:#efe1ca}
 <span class="tag">Traduction</span>
 <h3>Horatius, ce héros !</h3>
 <div>Un Romain seul face à l’armée étrusque.</div>
-</div>
 <label class="done">
-<input type="checkbox" data-done> Séance faite</label>
+<input type="checkbox" data-done> Séance faite</label></div><div class="lq-tools"><a class="lq-doc" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1ee5XgzvLDe6Lq3HKH8ZjqloDlH_gDMx3/view">📄 Document de classe</a><a class="lq-quiz" href="https://je-taime-maman-quiz-lecture.wweens.chatgpt.site/seances?seq=lat5&amp;s=4" target="_blank" rel="noopener" aria-label="LicQuiz · Séance 4 · Horatius, ce héros ! (nouvel onglet)" title="Jouer sur LicQuiz · Séance 4 · Horatius, ce héros !"><svg viewBox="0 0 52 50" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M25 3A21 21 0 1 0 46 24A21 21 0 0 0 25 3M25 10a14 14 0 1 1 0 28a14 14 0 1 1 0-28" fill-rule="evenodd"/><path d="M25 31L36 31L49 46L38 46Z"/><path d="M16 21C16 9 34 9 34 20C34 26 28 26 27 30H22C22 23 28 24 28 20C28 16 22 16 22 21Z" fill="white"/></svg><span>Lic<b>Quiz</b></span></a></div>
 </header>
 <div class="session-body">
-<div class="links">
-<a class="btn" target="_blank" href="https://drive.google.com/file/d/1ee5XgzvLDe6Lq3HKH8ZjqloDlH_gDMx3/view">📄 Document classe</a>
-<a class="btn" target="_blank" href="https://www.youtube.com/watch?v=F_p0XMXC8Ys">⛏️ Vidéo Minecraft</a>
-<a class="btn" target="_blank" href="https://view.genial.ly/64523a30e0a68c0010e3f91c">✨ Tableau interactif Genially</a>
-<a class="btn" target="_blank" href="https://wayground.com/join?gc=33213715&amp;source=liveDashboard">🎮 Wayground</a>
-</div>
+<div class="links"><a class="btn" target="_blank" href="https://www.youtube.com/watch?v=F_p0XMXC8Ys">⛏️ Vidéo Minecraft</a>
+<a class="btn" target="_blank" href="https://view.genial.ly/64523a30e0a68c0010e3f91c">✨ Tableau interactif Genially</a></div>
 <p class="notice">Porsenna veut rétablir Tarquin le Superbe. Horatius Coclès défend le pont Sublicius pendant que ses compagnons le détruisent derrière lui.</p>
 <details open>
 <summary>🖼️ Entrer dans la séance avec Charles Le Brun</summary>
@@ -392,16 +396,11 @@ th{background:#efe1ca}
 <i>Res Publica</i>
 </h3>
 <div>Comprendre les pouvoirs et symboles de la République.</div>
-</div>
 <label class="done">
-<input type="checkbox" data-done> Séance faite</label>
+<input type="checkbox" data-done> Séance faite</label></div><div class="lq-tools"><a class="lq-doc" target="_blank" rel="noopener" href="https://drive.google.com/file/d/17koJWn4TUS0NXCTM4udR_h9M8WXyodbJ/view">📄 Document de classe</a><a class="lq-quiz" href="https://je-taime-maman-quiz-lecture.wweens.chatgpt.site/seances?seq=lat5&amp;s=5" target="_blank" rel="noopener" aria-label="LicQuiz · Séance 5 · Res Publica (nouvel onglet)" title="Jouer sur LicQuiz · Séance 5 · Res Publica"><svg viewBox="0 0 52 50" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M25 3A21 21 0 1 0 46 24A21 21 0 0 0 25 3M25 10a14 14 0 1 1 0 28a14 14 0 1 1 0-28" fill-rule="evenodd"/><path d="M25 31L36 31L49 46L38 46Z"/><path d="M16 21C16 9 34 9 34 20C34 26 28 26 27 30H22C22 23 28 24 28 20C28 16 22 16 22 21Z" fill="white"/></svg><span>Lic<b>Quiz</b></span></a></div>
 </header>
 <div class="session-body">
-<div class="links">
-<a class="btn" target="_blank" href="https://drive.google.com/file/d/17koJWn4TUS0NXCTM4udR_h9M8WXyodbJ/view">📄 Document classe</a>
-<a class="btn" target="_blank" href="https://www.youtube.com/watch?v=Ugs0NBLMJAM">▶️ Leçon vidéo</a>
-<a class="btn" target="_blank" href="https://wayground.com/join?gc=06737171&amp;source=liveDashboard">🎮 Wayground</a>
-</div>
+<div class="links"><a class="btn" target="_blank" href="https://www.youtube.com/watch?v=Ugs0NBLMJAM">▶️ Leçon vidéo</a></div>
 <details open><summary>🎬 Comprendre les institutions en vidéo</summary><div><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Ugs0NBLMJAM" title="Organisation de la République romaine" allowfullscreen></iframe></div></div></details>
 <details open>
 <summary>🏛️ Qui fait quoi ?</summary>
